@@ -19,3 +19,11 @@ Here you will learn how to:
 - Either way, each spot should include at least one sound sample (either above or below).
 
 For more questions, feel free to contact: https://airtable.com/shrqwkt0q4Xgug36c
+
+# How to create a new instance of this map
+
+@akariv
+
+# How to create a new project based on this map's code
+
+@akariv
