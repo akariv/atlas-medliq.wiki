@@ -54,3 +54,5 @@ On the [[Troubled Waters: The Nile Conflict]] documentation page you will learn:
 
 # Create a new map
 Here we will explain how to add new maps to the project without depending on our own technology.
+
+@akariv
