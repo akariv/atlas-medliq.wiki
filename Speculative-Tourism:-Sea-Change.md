@@ -55,7 +55,7 @@ Each item should include:
 - Geo* - This is the code that sets the location and the camera angle. Use this [location helper map](use https://demos.mapbox.com/location-helper/) to set up the angle and copy the code to this field.
 - map_layers - This is a list of the Mapbox layer groups you would like to turn on in this map view, they are listed on the [MapLayers] table. Leaving it blank would leave the map as-is.
 
-## MapLayers
+### MapLayers
 Each item here is a composition of Mapbox layers to turn on or off together. We would mention only the Mapbox layers we might want to turn on or off at some point.
 
 Review it here: https://airtable.com/shrdLXlAycHnLD7IZ
@@ -63,15 +63,15 @@ Review it here: https://airtable.com/shrdLXlAycHnLD7IZ
 Each item should include:
 - Name* - Use something descriptive that would help you know what's there.
 - on_layers - which layers are turned on when this item is selected? Use the exact name of the layer from the Mapbox style (no spaces).
-- MapViews - shows which [MapViews] make use of this item.
+- MapViews - shows which [mapiews] make use of this item.
 
-## AudioTimestamps
+### AudioTimestamps
 Experimental feature, not documented at this point.
 
-## Authors
+### Authors
 Experimental crediting feature, not documented at this point.
 
-## Settings
+### Settings
 This is where we put some general settings for the map.
 
 Review it here: https://airtable.com/shrG4VHrT0XwnDxqg
@@ -82,10 +82,10 @@ Review it here: https://airtable.com/shrG4VHrT0XwnDxqg
 - start year - the year the timeline should start on.
 - inline css - experimental feature, not documented at this point.
 
-## Issue Tracking
+### Issue Tracking
 Used internally for project management and bug tracking
 
-## Contact Form
+### Contact Form
 Used internally for incoming inquieries
 
 # How to create a new project based on this map's code
