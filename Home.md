@@ -27,6 +27,7 @@ This is a user-generated content map for point based entries including text, ima
 
 You can find it here: https://medliq.art/water-above-water-below
 
+On the [[Water Above Water Below]] documentation page you will learn:
 * How to add Content to this map
 * How to create a new instance of this map
 * How to create a new project based on this map's code
@@ -36,6 +37,7 @@ This is a timeline for historic and speculative geographic narratives. It allows
 
 You can find it here: https://medliq.art/speculative-tourism-sea-change
 
+On the [[Speculative Tourism: Sea Change]] documentation page you will learn:
 * How to add Content to this map
 * How to create a new instance of this map
 * How to create a new project based on this map's code
@@ -45,6 +47,7 @@ This is a map presenting a set of audio clips from different speakers, each with
 
 You can find it here: https://medliq.art/troubled-waters-the-nile-conflict
 
+On the [[Troubled Waters: The Nile Conflict]] documentation page you will learn:
 * How to add Content to this map
 * How to create a new instance of this map
 * How to create a new project based on this map's code
