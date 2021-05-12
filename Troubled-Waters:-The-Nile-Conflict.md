@@ -88,11 +88,21 @@ Used internally for incoming inquiries
 
 ## Mapbox Architecture
 
-### Geographic data file
-@mushon
-
 ### Mapbox Style
-@mushon
+This is how we built the map and the graphic layout:
+1. We designed the base map as a style in [Mapbox](https://www.mapbox.com/designers/)
+2. We copied a screenshot to [Affinity Designer iPad version](https://affinity.serif.com/en-us/designer/ipad/) so we can use a stylus to create vector-form hand lettering
+3. Each of these vectors was exported as an SVG in (max size 512x512px) with a standard name format: segment+name+".svg" (for example: "mm3water.svg")
+4. We then [dropped the SVGs](https://docs.mapbox.com/help/glossary/svg/) back into the Mapbox style
+
+### Geographic data file
+Now we needed to connect the SVGs to a data file. We used Mapbox tools for that:
+1. We created a [dataset on Mapbox](https://docs.mapbox.com/studio-manual/reference/datasets/)
+2. Each point marks the center of the SVG we want to position on the map and two properties:
+  - segment - representing the ID of the audio-clip this point is a part of for example "ms2"
+  - name - this is the ID of the specific item, usually we used the text that was used in the SVG itself
+3. On the Mapbox style we used a [marker layer](https://docs.mapbox.com/studio-manual/examples/custom-icons-generic-markers/) to position the layers
+4. The code dynamically uses the [source filter](https://docs.mapbox.com/help/glossary/filter/) functionality to dynamically show only the parts that are relevant to each point in the interaction
 
 # How to create a new project based on this map's code
 
