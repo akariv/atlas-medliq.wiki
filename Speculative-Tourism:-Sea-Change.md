@@ -12,7 +12,7 @@ The Sea Change storyline was conceived as a complete piece. However if you are i
 # How to create a new instance of this map
 
 This project consists of three moving parts:
-- an AirTable Base, as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure)
+- an (AirTable Base)[https://airtable.com/shrJaozFV2H5HUtNs], as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure). (This is the link to the base for you to review and copy: https://airtable.com/shrJaozFV2H5HUtNs)
 - a MapBox Style, containing various layers which might be used in the timeline
 - an Angular Component, which binds all the pieces together.
 
