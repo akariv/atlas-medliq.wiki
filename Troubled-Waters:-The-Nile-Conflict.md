@@ -5,23 +5,54 @@ You can find it here: https://medliq.art/troubled-waters-the-nile-conflict
 Here you will learn how to:
 * [How to add Content to this map](#how-to-add-content-to-this-map)
 * [How to create a new instance of this map](#how-to-create-a-new-instance-of-this-map)
-* [How to create a new project based on this map's code](#how-to-create-a-new-project-based-on-this-maps-code)
 
 # How to add content to this map
 This map does is provided as a one-of content and does not allow for additional edits. Please consider creating a new instance of the map inspired by this one.
 
 # How to create a new instance of this map
 
-## Duplicate the project
-@akariv
+This project consists of three moving parts:
+- an [AirTable Base](https://airtable.com/shrgPyHamMPYI7axz), as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure). (This is the link to the base for you to review and copy: https://airtable.com/shrgPyHamMPYI7axz)
+- a MapBox Style, containing various elements which are used in the map (See more in the [map documentation](#mapbox-architecture))
+- an Angular Component, which binds all the pieces together.
 
-## Duplicate the DB
-@akariv
+In order to create a new map, you need to duplicate these 3 components and add there your content.
 
-## Conect the two
-@akariv
+More on duplicating AirTable bases can be found here: [[How To: Duplicate an AirTable Base]]
 
-## Tables structure:
+## Adding the Angular component
+
+This project is an [Angular](https://angular.io) base project, which means that any new content must follow this framework's guidelines and rules.
+
+The Speculative Tourism map is an instance of the `TalkingHeadsMap` component, which is a generic component that implements the logic of the map without referencing the specific content of the map.
+
+In order to create a new map component, use Angular's command
+
+`$ ng g c maps/demo-map` (replace demo-map with your map's name)
+
+It will create three files for code, html and style. The code and style files can be left as-is, and the html should contain the following content:
+
+```html
+<app-talking-heads-map
+    id='troubled-waters-the-nile-conflict'
+    airtableBase='appfJRhs6ZsWF5OtU'
+    subtitle='Troubled Waters / '
+    title='The Nile Conflict'
+    infobarTitle='Troubled Waters: The Nile Conflict'
+    infobarSubtitle='A turn of the tide in the Mediterranean'
+    mapStyle='mapbox://styles/atlasmedliq/ckiocyuoy4o9217qsvjosbxxj'
+>
+</app-talking-heads-map>
+``` 
+
+(You need to replace the values based on your own content, of course).
+
+Notice the `airtableBase` and `mapStyle` identifiers which bind this map to its content and map style.
+
+To add the final component to the map, please follow the steps in [[How To: Add a new map to the project]]
+
+## AirTable Base structure 
+
 The data that feeds this map is structured through a set of tables we will describe below:
 
 ### Segment
@@ -103,7 +134,3 @@ Now we needed to connect the SVGs to a data file. We used Mapbox tools for that:
   - name - this is the ID of the specific item, usually we used the text that was used in the SVG itself
 3. On the Mapbox style we used a [marker layer](https://docs.mapbox.com/studio-manual/examples/custom-icons-generic-markers/) to position the layers
 4. The code dynamically uses the [source filter](https://docs.mapbox.com/help/glossary/filter/) functionality to dynamically show only the parts that are relevant to each point in the interaction
-
-# How to create a new project based on this map's code
-
-@akariv
