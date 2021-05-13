@@ -2,11 +2,6 @@ This is a user-generated content map for point based entries including text, ima
 
 You can find it here: https://medliq.art/water-above-water-below
 
-Here you will learn how to:
-* [How to add Content to this map](#how-to-add-content-to-this-map)
-* [How to create a new instance of this map](#how-to-create-a-new-instance-of-this-map)
-* [How to create a new project based on this map's code](#how-to-create-a-new-project-based-on-this-maps-code)
-
 # How to add content to this map
 
 ## Two steps
@@ -20,10 +15,3 @@ Here you will learn how to:
 
 For more questions, feel free to contact: https://airtable.com/shrqwkt0q4Xgug36c
 
-# How to create a new instance of this map
-
-@akariv
-
-# How to create a new project based on this map's code
-
-@akariv
