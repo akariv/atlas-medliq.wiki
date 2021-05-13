@@ -27,3 +27,8 @@ Note that the url path needs to match in all locations, as they are currently no
 
 If you're working on a fork of this repo, then you're free to change these files yourself.
 If you want to add the map to the site hosted at http://medliq.art, then please open a pull request with your modified code and include the metadata information there. 
+
+# What if I don't want to work with Angular?
+
+You can always host your map on a separate site and add a link to it from the site's main page, but you won't be able bundle it with the rest of the site and host it at the same location.
+
