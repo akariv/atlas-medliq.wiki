@@ -12,15 +12,13 @@ The Sea Change storyline was conceived as a complete piece. However if you are i
 # How to create a new instance of this map
 
 This project consists of three moving parts:
-- an (AirTable Base)[https://airtable.com/shrN6Tmup3CV0X7Ky], as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure). (This is the link to the base for you to review and copy: https://airtable.com/shrN6Tmup3CV0X7Ky)
+- an [AirTable Base](https://airtable.com/shrN6Tmup3CV0X7Ky), as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure). (This is the link to the base for you to review and copy: https://airtable.com/shrN6Tmup3CV0X7Ky)
 - a MapBox Style, containing various layers which might be used in the timeline
 - an Angular Component, which binds all the pieces together.
 
 In order to create a new map, you need to duplicate these 3 components and add there your content.
 
-The first two steps are covered in the following guides:
-- [[How To: Duplicate an AirTable Base]]
-- [[How To: Duplicate a MapBox Style]]
+More on duplicating AirTable bases can be found here: [[How To: Duplicate an AirTable Base]]
 
 ## Adding the Angular component
 
