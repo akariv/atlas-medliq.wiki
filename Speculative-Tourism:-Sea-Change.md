@@ -5,23 +5,56 @@ You can find it here: https://medliq.art/speculative-tourism-sea-change
 Here you will learn how to:
 * [How to add Content to this map](#how-to-add-content-to-this-map)
 * [How to create a new instance of this map](#how-to-create-a-new-instance-of-this-map)
-* [How to create a new project based on this map's code](#how-to-create-a-new-project-based-on-this-maps-code)
 
 # How to add content to this map
 The Sea Change storyline was conceived as a complete piece. However if you are interested in suggesting new item to the timeline, the authors would love to talk to you. Please contact them here: https://airtable.com/shrVFdAjiZeZ3of9o
 
 # How to create a new instance of this map
 
-## Duplicate the project
-@akariv
+This project consists of three moving parts:
+- an AirTable Base, as the backend in which all information is stored (see the documentation on its [structure](#airtable-base-structure)
+- a MapBox Style, containing various layers which might be used in the timeline
+- an Angular Component, which binds all the pieces together.
 
-## Duplicate the DB
-@akariv
+In order to create a new map, you need to duplicate these 3 components and add there your content.
 
-## Conect the two
-@akariv
+The first two steps are covered in the following guides:
+- [[How To: Duplicate an AirTable Base]]
+- [[How To: Duplicate a MapBox Style]]
 
-## Tables structure:
+## Adding the Angular component
+
+This project is an [Angular](https://angular.io) base project, which means that any new content must follow this framework's guidelines and rules.
+
+The Speculative Tourism map is an instance of the `TimelineMap` component, which is a generic component that implements the logic of the map without referencing the specific content of the map.
+
+In order to create a new map component, use Angular's command
+
+`$ ng g c maps/demo-map` (replace demo-map with your map's name)
+
+It will create three files for code, html and style. The code and style files can be left as-is, and the html should contain the following content:
+
+```html
+<app-timeline-map
+    id='M2'
+    airtableBase='appk4QxOhg2XleeTM'
+    subtitle='Speculative Tourism / '
+    title='Sea Change'
+    infobarTitle='Speculative Tourism: Sea change'
+    infobarSubtitle='A turn of the tide in the Mediterranean'
+    mapStyle='mapbox://styles/atlasmedliq/ckiodibg82x1k17tcof8e9pmd'
+>
+</app-timeline-map>
+``` 
+
+(You need to replace the values based on your own content, of course).
+
+Notice the `airtableBase` and `mapStyle` identifiers which bind this map to its content and map style.
+
+To add the final component to the map, please follow the steps in [[How To: Add a new map to the project]]
+
+## AirTable Base structure 
+
 The data that feeds this map is structured through a set of tables we will describe below:
 
 ### Content
@@ -63,7 +96,7 @@ Review it here: https://airtable.com/shrdLXlAycHnLD7IZ
 Each item should include:
 - Name* - Use something descriptive that would help you know what's there.
 - on_layers* - which layers are turned on when this item is selected? Use the exact name of the layer from the Mapbox style (no spaces).
-- MapViews - shows which [mapiews](#mapiews) make use of this item.
+- MapViews - shows which [mapiews](#mapviews) make use of this item.
 
 ### AudioTimestamps
 Experimental feature, not documented at this point.
@@ -86,8 +119,4 @@ Review it here: https://airtable.com/shrG4VHrT0XwnDxqg
 Used internally for project management and bug tracking
 
 ### Contact Form
-Used internally for incoming inquieries
-
-# How to create a new project based on this map's code
-
-@akariv
+Used internally for incoming inquiries
