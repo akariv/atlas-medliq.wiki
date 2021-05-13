@@ -26,6 +26,8 @@ This project is an [Angular](https://angular.io) base project, which means that 
 
 The Speculative Tourism map is an instance of the `TimelineMap` component, which is a generic component that implements the logic of the map without referencing the specific content of the map.
 
+To add new functionality to the map, you can either add it in your own component, or generalize the base component so that this functionality will be available to all maps that are based on it.
+
 In order to create a new map component, use Angular's command
 
 `$ ng g c maps/demo-map` (replace demo-map with your map's name)
